@@ -1,0 +1,28 @@
+<CodeBlock language="gitignore" editable>
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+Virtual environments
+.venv/
+venv/
+env/
+ENV/
+Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+IDE and editor
+.vscode/
+.idea/
+OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+Logs and generated outputs
+*.log
+outputs/
+experiments/
+</CodeBlock>
